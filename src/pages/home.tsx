@@ -85,7 +85,7 @@ export default function Home() {
       <section className="relative h-screen w-full flex items-center justify-center overflow-hidden pt-20">
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/hero-spa.jpg" 
+            src={`${import.meta.env.BASE_URL}images/hero-spa.jpg`}
             alt="Luxury Spa Room" 
             className="w-full h-full object-cover object-center scale-105"
           />
@@ -216,7 +216,7 @@ export default function Home() {
               className="md:w-1/2 relative aspect-[4/5] w-full max-w-md mx-auto"
             >
               <img 
-                src="/images/spa-ambiance.jpg" 
+                src={`${import.meta.env.BASE_URL}images/spa-ambiance.jpg`}
                 alt="Spa Ambiance" 
                 className="w-full h-full object-cover"
               />
@@ -258,7 +258,7 @@ export default function Home() {
           whileInView={{ scale: 1 }}
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 1.5 }}
-          src="/images/massage-detail.jpg" 
+          src={`${import.meta.env.BASE_URL}images/massage-detail.jpg`}
           alt="Massage Detail" 
           className="w-full h-full object-cover"
         />
